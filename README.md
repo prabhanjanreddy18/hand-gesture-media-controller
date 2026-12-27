@@ -1,5 +1,7 @@
 # GestureFlow
 
+[**Live Demo**](https://prabhanjanreddy18.github.io/hand-gesture-media-controller/)
+
 Control local media and YouTube playback with one hand. GestureFlow recognizes five hand poses and two swipes, then translates them into playback commands. The browser app controls its own player. The Windows app controls a compatible media session and system audio.
 
 ![GestureFlow homepage with a hand surrounded by six media controls over a sunset, the player and practice buttons, and seven gesture cards](docs/screenshots/homepage.png)
