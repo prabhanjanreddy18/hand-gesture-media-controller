@@ -1,0 +1,6 @@
+# Preserve binary assets and the package-supplied WASM loader bytes on Windows.
+*.task binary
+*.wasm binary
+*.webm binary
+*.jpg binary
+web/public/wasm/*.js -text

@@ -1,0 +1,125 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build outputs
+dist/
+build/
+web/dist/
+web/build/
+desktop/dist/
+desktop/build/
+
+# Package files
+*.egg-info/
+*.egg
+.eggs/
+*.manifest
+*.spec
+!desktop/gestureflow.spec
+.verification/
+.claude/
+
+# Local secrets and virtual environments
+.env
+.env.*
+*.env
+*.env.*
+.npmrc
+*.pfx
+*.pem
+*.key
+*.p12
+*.jks
+*.credentials
+credentials.json
+secrets.json
+.secrets/
+.aws/
+.ssh/
+id_rsa
+id_ed25519
+.venv
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+*.iml
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+*.cover
+htmlcov/
+
+# Browser reports and local camera fixtures (keep web/public/sample.webm)
+recordings/
+captures/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+!web/public/sample.webm
+thanos_handgesture.*
+horizon.png
+playwright-report/
+test-results/
+*.y4m
+*.mjpeg
+*.mjpg
+victory.jpg
+thumb_up.jpg
+left_hands.jpg
+fist.jpg
+test-video.*
+test_video.*
+test.webm
+test.mp4
+*.log.*
+.vite/
+.cache/
+
+# Temp files
+/one command for project.txt
+*.tmp
+*.temp
+*.bak
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Python
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Production builds
+.webpack/
+*.build
